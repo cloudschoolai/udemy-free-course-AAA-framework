@@ -1,0 +1,16 @@
+Computer,Name,DisplayName,Status,StartType,Critical
+FS01,LanmanServer,Server,Running,Automatic,Yes
+FS01,Spooler,Print Spooler,Running,Automatic,Yes
+FS01,W32Time,Windows Time,Running,Automatic,Yes
+FS01,wuauserv,Windows Update,Stopped,Manual,No
+FS01,Dnscache,DNS Client,Running,Automatic,Yes
+FS02,LanmanServer,Server,Running,Automatic,Yes
+FS02,Spooler,Print Spooler,Stopped,Automatic,Yes
+FS02,W32Time,Windows Time,Running,Automatic,Yes
+FS02,wuauserv,Windows Update,Stopped,Manual,No
+FS02,Dnscache,DNS Client,Running,Automatic,Yes
+FS03,LanmanServer,Server,Running,Automatic,Yes
+FS03,Spooler,Print Spooler,Running,Automatic,Yes
+FS03,W32Time,Windows Time,Running,Automatic,Yes
+FS03,wuauserv,Windows Update,Stopped,Manual,No
+FS03,Dnscache,DNS Client,Running,Automatic,Yes
