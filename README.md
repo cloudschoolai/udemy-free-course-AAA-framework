@@ -55,7 +55,8 @@ Everything here is free to use and adapt. All lab data is **synthetic**: no real
 
 ## Questions and fixes
 
-Found a mistake or a tool that changed? Please open an issue in this repository. AI products change monthly, and we keep these files current.
+- **Questions, or want to share what you built?** Use the [Discussions](https://github.com/cloudschoolai/udemy-free-course-AAA-framework/discussions) tab. Free Udemy courses have no Q&A, so this is where we talk.
+- **Found a mistake or a tool that changed?** Please open an issue. AI products change monthly, and we keep these files current.
 
 ## About
 
