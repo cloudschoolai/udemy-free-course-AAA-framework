@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aaa-lab3": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2.4.1",
+        "/Users/YOUR-USERNAME/aaa-lab3"
+      ]
+    }
+  }
+}

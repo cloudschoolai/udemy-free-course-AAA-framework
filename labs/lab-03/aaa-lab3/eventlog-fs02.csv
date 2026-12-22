@@ -1,0 +1,20 @@
+TimeCreated,Computer,Level,ProviderName,Id,Message
+2026-12-14 07:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-14 08:00:00,FS02,Error,Service Control Manager,7034,The Print Spooler service terminated unexpectedly. It has done this 1 time(s).
+2026-12-14 12:00:00,FS02,Warning,srv,2013,The D: disk is at or near capacity. You may need to delete some files.
+2026-12-14 13:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-14 19:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-14 20:00:00,FS02,Error,Service Control Manager,7034,The Print Spooler service terminated unexpectedly. It has done this 2 time(s).
+2026-12-15 01:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-15 07:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-15 09:00:00,FS02,Error,Service Control Manager,7034,The Print Spooler service terminated unexpectedly. It has done this 3 time(s).
+2026-12-15 12:00:00,FS02,Warning,srv,2013,The D: disk is at or near capacity. You may need to delete some files.
+2026-12-15 13:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-15 19:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-15 23:00:00,FS02,Error,Service Control Manager,7034,The Print Spooler service terminated unexpectedly. It has done this 4 time(s).
+2026-12-16 01:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-16 06:00:00,FS02,Warning,srv,2013,The D: disk is at or near capacity. You may need to delete some files.
+2026-12-16 07:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
+2026-12-16 10:00:00,FS02,Error,Service Control Manager,7034,The Print Spooler service terminated unexpectedly. It has done this 5 time(s).
+2026-12-16 10:02:00,FS02,Error,Application Error,1000,"Faulting application name: spoolsv.exe, Faulting module name: contoso-labelprint.dll (third-party print driver)."
+2026-12-16 13:17:00,FS02,Information,Service Control Manager,7036,The Windows Update service entered the stopped state.
